@@ -1,0 +1,14 @@
+{
+  "upstream_commit": "8091e19394419b258ec585509b2ad9231ec6eab4",
+  "upstream_lock_sha256": "2c17ba0bdf4f36aee9e4ebb672a4ffc8710f99bf7e78a038e0f58f70185bc54b",
+  "seed": 418723,
+  "development_replicates": 3,
+  "test_replicates": 6,
+  "python": "3.10.13",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "clustalw": "2.1",
+  "max_abs_reference_vs_batch": 2.6645352591003757e-15,
+  "threshold_split": "development, blocks/clean only",
+  "positive_class": "variable"
+}

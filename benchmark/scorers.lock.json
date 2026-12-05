@@ -1,0 +1,18 @@
+{
+  "baseline/data/reference/blosum62_joint.tsv": "18d4b3d75eb53cef809a98f2ca1a0f61fb58a7b627dff6d5a29431bd57fda821",
+  "baseline/src/msa_conservation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "baseline/src/msa_conservation/msa.py": "33f95aa48585da5aed0ea1625a2f2e61f2e0bcbb49fe4e8dab859624bf168ff0",
+  "baseline/src/msa_conservation/scoring/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "baseline/src/msa_conservation/scoring/baseline.py": "234342a83d504e6150ef9a6e626a8d859290683275269597f0bf9746755700fe",
+  "baseline/src/msa_conservation/scoring/entropy.py": "87d70e10db6e4f9436cb5ad033bb6cb502cde7b994676bca0d4b2eec5802bb98",
+  "baseline/src/msa_conservation/scoring/substitution.py": "94d1ed0ae52594a6148f38fdc30895a70d6e190408f0a9517b457c01911cbb19",
+  "benchmark/results/scaw_revision/parameters.json": "d87458ac55fcef0563edefbf70509633e9ba94f4c79ecef239e00af16b8f137a",
+  "rvne/src/msa_conservation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "rvne/src/msa_conservation/data/blosum62.qij": "be65e4766055aef0a60d76ca0109dbc5e535ec751ecd79c53780e76bb5a8f5f5",
+  "rvne/src/msa_conservation/msa.py": "2418024a51ab07dcf712a1a1f98f939aadcd0d9bdd6f178ac2e2e2ffa687d87c",
+  "rvne/src/msa_conservation/scoring/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "rvne/src/msa_conservation/scoring/rvne.py": "2cc604887178e20377bf95e5afbf7f06f382d994825bdedf7d8cfe18123b5f7f",
+  "rvne/src/msa_conservation/scoring/substitution.py": "1785749b6cd01bc96c3619ba70e091519c3a6af4224894099383f1e7bf1aee8b",
+  "scaw_rvne/rvne_optimized.py": "84c7410763a0947ff1153a7c4ff575df82a3df83312018a3e640e137b75ede78",
+  "scaw_rvne/scaw.py": "09f5bb2156a991de30f905e6703132dc7827858878bf9548fc5b8a12c357d0af"
+}
